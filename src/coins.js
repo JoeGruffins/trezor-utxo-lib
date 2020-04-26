@@ -14,6 +14,8 @@ const coins = {
   PEERCOIN: 'ppc',
   PEERCOINTEST: 'tppc',
   KMD: 'kmd'
+  DASH: 'dash',
+  DCR: 'dcr'
 }
 
 coins.isBitcoin = function (network) {
@@ -79,6 +81,7 @@ coins.isValidCoin = typeforce.oneOf(
   coins.isZcashType,
   coins.isCapricoin,
   coins.isPeercoin
+  coins.isDecred
 )
 
 module.exports = coins
