@@ -15,7 +15,9 @@ const coins = {
   PEERCOINTEST: 'tppc',
   KMD: 'kmd'
   DASH: 'dash',
-  DCR: 'dcr'
+  DCR: 'dcr',
+  TDCR: 'tdcr',
+  SDCR: 'sdcr'
 }
 
 coins.isBitcoin = function (network) {
@@ -68,6 +70,12 @@ coins.isPeercoin = function (network) {
 
 coins.hasTimestamp = function (network) {
   return this.isCapricoin(network) || this.isPeercoin(network)
+}
+
+coins.isDecred = function (network) {
+  return typeforce.value(coins.DCR)(network.coin) ||
+         typeforce.value(coins.TDCR)(network.coin) ||
+         typeforce.value(coins.SDCR)(network.coin)
 }
 
 coins.isValidCoin = typeforce.oneOf(
