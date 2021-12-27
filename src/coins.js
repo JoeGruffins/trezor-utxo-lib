@@ -13,8 +13,7 @@ const coins = {
   CAPRICOIN: 'cpc',
   PEERCOIN: 'ppc',
   PEERCOINTEST: 'tppc',
-  KMD: 'kmd'
-  DASH: 'dash',
+  KMD: 'kmd',
   DCR: 'dcr',
   TDCR: 'tdcr',
   SDCR: 'sdcr'
@@ -88,7 +87,7 @@ coins.isValidCoin = typeforce.oneOf(
   coins.isKomodo,
   coins.isZcashType,
   coins.isCapricoin,
-  coins.isPeercoin
+  coins.isPeercoin,
   coins.isDecred
 )
 

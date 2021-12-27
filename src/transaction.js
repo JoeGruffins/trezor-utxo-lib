@@ -1359,7 +1359,7 @@ Transaction.prototype.__toBuffer = function (buffer, initialOffset, __allowWitne
     writeUInt16(this.type)
   } else if (isDecred) {
     writeUInt16(this.version)
-    if(!__allowWitness) {
+    if (!__allowWitness) {
       writeUInt16(Transaction.DECRED_TX_SERIALIZE_NO_WITNESS)
     } else {
       writeUInt16(this.type)
